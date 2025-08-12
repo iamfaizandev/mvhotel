@@ -1,0 +1,11 @@
+.payment-container .payment-box {
+  display: block;
+  width: 50%;
+  margin: auto;
+  margin-top: 10%;
+  margin-bottom: 20%;
+}
+#paypal-button-container {
+  width: 50%;
+  margin-left: 25%;
+}

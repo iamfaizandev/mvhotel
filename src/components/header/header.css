@@ -1,0 +1,57 @@
+.header {
+  position: relative;
+}
+
+.image-carousel img {
+  max-height: 600px;
+  object-fit: cover;
+
+  width: 100%;
+}
+
+.carousel-caption {
+  backdrop-filter: blur(4px);
+  height: 140px;
+  padding: 1rem;
+  border-radius: 5px;
+  position: relative;
+  top: 40%;
+}
+.carousel-inner {
+  box-shadow: 1px 1px 15px rgb(0, 0, 0);
+}
+.carousel-caption h3 {
+  font-size: 4rem;
+  color: #fff;
+}
+
+.carousel-caption p {
+  font-size: 1rem;
+  color: #f6f1f1;
+}
+@media (max-width: 768px) {
+  .image-carousel img {
+    object-fit: fill;
+    height: 350px;
+  }
+  .carousel-caption {
+    backdrop-filter: blur(4px);
+    height: 100px;
+    text-align: justify;
+    padding: 1rem;
+    border-radius: 5px;
+    position: relative;
+    padding: 4%;
+    top: 30%;
+  }
+  .carousel-caption h3 {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 0%;
+  }
+  .carousel-caption p {
+    font-size: 1rem;
+    color: #f6f1f1;
+    text-align: center;
+  }
+}

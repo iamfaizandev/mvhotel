@@ -1,0 +1,53 @@
+/* .about-page {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 50px;
+  background-image: url(../../assets/img1.jpg);
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 1.5rem;
+}
+
+.about-section {
+  margin: 20px 0;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-section p {
+  margin-bottom: 15px;
+} */
+.about-page .about-top {
+  text-align: center;
+  padding: 50px;
+  box-shadow: 0 0 8px rgb(233, 201, 201);
+  backdrop-filter: blur(15px);
+}
+.about-page main {
+  padding: 5%;
+}
+.about-page main p {
+  font-size: 25px;
+}
+.about-page small {
+  font-size: 20px;
+  color: gray;
+}
